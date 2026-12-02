@@ -25,6 +25,10 @@ make verify
 make pdf replay
 ```
 
+## Lean 4 formalization
+
+The [Lean source and reproduction guide](formalization/README.md) cover Theorem 1.1 and the separate degree-78 example. [Lean proof checks](https://github.com/h-lu/hilbert-numbers-quartic-lower-bound/actions/workflows/lean.yml) rebuild the proof and replay both results.
+
 ## Suggested citation
 
 Haibo Lu, Mingkang Ni, and Limeng Wu. *A Quartic Lower Bound for Hilbert Numbers via Nested Limit Cycles*. Preprint, 2 December 2026.
