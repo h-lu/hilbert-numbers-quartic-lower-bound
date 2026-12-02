@@ -2,6 +2,8 @@
 
 **Haibo Lu, Mingkang Ni, and Limeng Wu · 2 December 2026**
 
+**Version 1.1.0** · Revised historical context, proof exposition, and reproducibility notes.
+
 This repository accompanies a research preprint on the second part of Hilbert’s 16th problem. It includes the manuscript, its LaTeX source and the programs that reproduce the finite certificate and supporting diagnostics.
 
 ## Result

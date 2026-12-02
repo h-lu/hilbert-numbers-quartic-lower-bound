@@ -1,4 +1,4 @@
-"""Independent finite diagnostics for R01. Run with python3 -B diagnostics.py."""
+"""Independent contour, residue and moving-oval diagnostics for the quartic construction."""
 
 from flint import acb, acb_poly, arb, ctx
 
