@@ -1,0 +1,12 @@
+Both edge restrictions and degree bounds pass for m = 6, 8, 13.
+Arb isolates all four roots and certifies eight sign changes for n = 2.
+Before and after translation, the degree-78 part is (0, -epsilon^2*x^78).
+Dyadic bounds verified: E0=2^-90, E1<2^-77, U<2^-798, Bv<2^301, Bvt<2^438.
+Exact rational C1 bounds certify three simple first-variation zeros on regular ovals.
+Three-scale oriented quadrature gives winding 2, 3, 3 at t=112, 28, 7.
+Normalized moment value from the roots: [2.67126474183e-7 +/- 4.11e-19]
+Normalized moment slope from the roots: [1.96343815479e-6 +/- 4.51e-18]
+Both absolute discrepancies divided by (1/256)^36 are below 2^-60.
+Moving-arc slope at sigma=2^-5: [1.42409523349 +/- 4.44e-12]
+Moving-arc slope at sigma=2^-16: [-1.99496546160 +/- 2.34e-12]
+Omitting the energy-motion term reverses the derivative sign at sigma=2^-5.

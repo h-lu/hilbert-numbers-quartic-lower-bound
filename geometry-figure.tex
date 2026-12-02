@@ -1,0 +1,77 @@
+% The physical ovals are sampled from H=h. A single angular parameter joins
+% the two branches smoothly: x=L sin(u), v=(1-L cos(u)/sqrt(1-x^2))/2.
+\definecolor{ovalink}{RGB}{31,87,102}
+\definecolor{ovalwash}{RGB}{222,237,239}
+\definecolor{edgeink}{RGB}{66,73,80}
+\definecolor{contourink}{RGB}{102,70,42}
+\definecolor{contourwash}{RGB}{246,239,226}
+\newcommand{\ovalpath}[3]{%
+ plot[domain=#2:#3,samples=145,variable=\u]
+ ({#1*sin(\u)},
+  {(#1*sin(\u))^6+(1-#1*cos(\u)/sqrt(1-(#1*sin(\u))^2))/2})}
+\begin{minipage}[t]{.53\linewidth}
+\centering
+{\small\bfseries (a) The physical \((x,y)\)-plane\par}\vspace{.5em}
+\begin{tikzpicture}[x=2.12cm,y=1.85cm,font=\small,>=Stealth,
+  line cap=round,line join=round]
+  \path[use as bounding box] (-1.50,-.44) rectangle (1.47,2.29);
+  \draw[gray!75,thin,->] (-1.21,-.18) -- (1.22,-.18) node[right,black] {\(x\)};
+  \draw[gray!75,thin,->] (-1.21,-.18) -- (-1.21,2.10) node[left,black,inner sep=2pt] {\(y\)};
+  \foreach \s in {-1,0,1}
+    \draw[gray!75,thin] (\s,-.18) -- (\s,-.22) node[below,black,font=\scriptsize] {\(\s\)};
+  \foreach \s in {0,1,2}
+    \draw[gray!75,thin] (-1.21,\s) -- (-1.25,\s) node[left,black,font=\scriptsize] {\(\s\)};
+  \pgfmathsetmacro{\outerradius}{sqrt(.75)}
+  \pgfmathsetmacro{\innerradius}{.5}
+  \fill[ovalwash,even odd rule]
+      \ovalpath{\outerradius}{0}{360} -- cycle
+      \ovalpath{\innerradius}{0}{360} -- cycle;
+  \draw[edgeink,dashed,line width=.75pt]
+      plot[domain=-1:1,samples=101] (\x,{(\x)^6}) -- (1,2)
+      -- plot[domain=1:-1,samples=101] (\x,{1+(\x)^6}) -- cycle;
+  \draw[ovalink,line width=.9pt] \ovalpath{\outerradius}{0}{360} -- cycle;
+  \draw[ovalink,line width=.9pt] \ovalpath{\innerradius}{0}{360} -- cycle;
+  \draw[ovalink,line width=.9pt,-{Stealth[length=2.1mm]}]
+      \ovalpath{\innerradius}{15}{47};
+  \draw[black,dash pattern=on 0pt off 2.2pt,line width=.85pt] (0,0) -- (0,.5);
+  \draw[black,line width=1.55pt] (0,{(1-\outerradius)/2}) -- (0,{(1-\innerradius)/2});
+  \foreach \rad in {\outerradius,\innerradius}
+    \draw[black,line width=.9pt] (-.026,{(1-\rad)/2}) -- (.026,{(1-\rad)/2});
+  \node[anchor=west,inner sep=1.5pt] at (.015,.375) {\(\Sigma\)};
+  \fill (0,.5) circle[radius=1.2pt];
+  \node[above right,inner sep=1.5pt] at (0,.5) {\(p\)};
+  \node[above,inner sep=2pt] at (0,1.01) {\(v=1\)};
+  \draw[edgeink,thin] (.83,{(.83)^6}) -- (.98,.29);
+  \node[right,inner sep=1.5pt] at (.98,.29) {\(v=0\)};
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[t]{.45\linewidth}
+\centering
+{\small\bfseries (b) The auxiliary \(w\)-plane\par}\vspace{.5em}
+\begin{tikzpicture}[x=1.93cm,y=1.93cm,font=\small,>=Stealth,
+  line cap=round,line join=round]
+  \path[use as bounding box] (-1.58,-1.27) rectangle (.88,1.37);
+  \fill[contourwash] (0,-1) -- (0,1)
+      -- plot[domain=1:-1,samples=121] ({(\x)^2-1},\x) -- cycle;
+  \draw[gray!75,thin,->] (-1.30,0) -- (.55,0) node[right,black] {\(\Real w\)};
+  \draw[gray!75,thin,->] (0,-1.14) -- (0,1.18) node[right,black,inner sep=3pt] {\(\Imag w\)};
+  \draw[contourink,line width=1.05pt] (0,-1) -- (0,1)
+      -- plot[domain=1:-1,samples=121] ({(\x)^2-1},\x);
+  \draw[contourink,line width=1.05pt,-{Stealth[length=2.2mm]}] (0,.37) -- (0,.63);
+  \draw[contourink,line width=1.05pt,-{Stealth[length=2.2mm]}]
+      plot[domain=-.14:-.38,samples=18] ({(\x)^2-1},\x);
+  \node[right,inner sep=3pt] at (0,1) {\(\ii\)};
+  \node[right,inner sep=3pt] at (0,-1) {\(-\ii\)};
+  \node[right,inner sep=3pt] at (0,.54) {\(w_0\)};
+  \node[left,inner sep=3pt] at (-.64,.60) {\(w_1\)};
+  \node[below left,inner sep=2pt] at (-1,0) {\(-1\)};
+  \node[below right,inner sep=2pt] at (0,0) {\(0\)};
+  % At n=1, tau=1/4, t=7 the two roots are (-1 +/- i sqrt(7))/16.
+  \foreach \s in {-1,1}{
+    \begin{scope}[shift={({-1/16},{\s*sqrt(7)/16})}]
+      \draw[black,line width=.85pt] (-.024,-.024) -- (.024,.024)
+                                    (-.024,.024) -- (.024,-.024);
+    \end{scope}
+  }
+\end{tikzpicture}
+\end{minipage}

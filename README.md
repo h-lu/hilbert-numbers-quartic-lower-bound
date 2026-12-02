@@ -1,0 +1,28 @@
+# A Quartic Lower Bound for Hilbert Numbers via Nested Limit Cycles
+
+**Haibo Lu, Mingkang Ni, and Limeng Wu · 2 December 2026**
+
+This repository accompanies a research preprint on the second part of Hilbert’s 16th problem. It includes the manuscript, its LaTeX source and the programs that reproduce the finite certificate and supporting diagnostics.
+
+## Result
+
+For each integer degree $D \ge 78$, set $m=\lfloor(D-6)/12\rfloor$ and $n=\lfloor m^2/28\rfloor$. The paper constructs a real planar polynomial vector field of exact degree $D$ with rational coefficients and at least $2n^2$ nested hyperbolic limit cycles. This bound is asymptotic to $D^4/8{,}128{,}512$. The cycles bifurcate simultaneously from regular ovals of one period annulus.
+
+The all-degree theorem has an analytic proof. The separate degree-78 example verifies three cycles by combining an exact finite certificate with the analytic persistence argument. The numerical diagnostics do not prove the all-degree theorem.
+
+## Read and reproduce
+
+- [Preprint PDF](paper.pdf) · [LaTeX](paper.tex)
+- [Exact finite certificate](verification/check.py) · [Independent diagnostics](verification/diagnostics.py) · [Expected output](verification/replay.txt)
+
+Use Python 3, the listed Python dependencies, GNU Make, pdfLaTeX and BibTeX. From the repository root:
+
+```sh
+python3 -m pip install -r verification/requirements.txt
+make verify
+make pdf replay
+```
+
+## Suggested citation
+
+Haibo Lu, Mingkang Ni, and Limeng Wu. *A Quartic Lower Bound for Hilbert Numbers via Nested Limit Cycles*. Preprint, 2 December 2026.
