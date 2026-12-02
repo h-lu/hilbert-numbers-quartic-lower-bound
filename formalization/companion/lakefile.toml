@@ -1,0 +1,19 @@
+name = "quarticIntegration"
+version = "0.1.0"
+defaultTargets = ["QuarticIntegration"]
+
+[[require]]
+name = "quarticHilbert"
+path = "../lean"
+
+[[require]]
+name = "quarticCompatibility"
+path = "../probes"
+
+[[require]]
+name = "hilbert16"
+path = ".upstream/lean"
+
+[[lean_lib]]
+name = "QuarticIntegration"
+roots = ["QuarticIntegration", "CompanionProbe", "SmoothFirstReturn", "QuarticReturn", "SectionChart", "NestedFlights", "CycleRealization", "PeriodAnnulus", "FamilyConclusion", "FiniteAppendix", "HilbertNumber", "PaperMain"]
