@@ -32,3 +32,7 @@ The [Lean source and reproduction guide](formalization/README.md) cover Theorem 
 ## Suggested citation
 
 Haibo Lu, Mingkang Ni, and Limeng Wu. *A Quartic Lower Bound for Hilbert Numbers via Nested Limit Cycles*. Preprint, 2 December 2026.
+
+## Licenses
+
+Project-authored Lean and reproducibility code is licensed under Apache-2.0. The paper retains CC BY 4.0. See [the licensing guide](LICENSING.md) for the scope and third-party notices.
