@@ -4,7 +4,9 @@
 
 **Version 1.1.0** · Revised historical context, proof exposition, and reproducibility notes.
 
-This repository accompanies a research preprint on the second part of Hilbert’s 16th problem. It includes the manuscript, its LaTeX source and the programs that reproduce the finite certificate and supporting diagnostics.
+[Preprint PDF](paper.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24739282) · [Lean 4 formalization](formalization/README.md) · [Reproduction](#read-and-reproduce)
+
+**Main result:** a two-edge construction gives a quartic lower bound for nested hyperbolic limit cycles in a single period annulus. Theorem 1.1 and the separate degree-78 example are covered by the Lean 4 formalization. This is a lower bound for Hilbert’s 16th problem.
 
 ## Result
 
