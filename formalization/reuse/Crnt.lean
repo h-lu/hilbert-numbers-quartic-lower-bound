@@ -1,0 +1,8 @@
+module
+
+public import CRNT.Dynamics.ReturnMapPeriodicOrbit
+
+#print axioms CRNT.TransversalSection.crossingTime_isCrossing
+#print axioms CRNT.TransversalSection.hasStrictFDerivAt_crossingTime
+#print axioms CRNT.TransversalSection.hasFDerivAt_returnMap
+#print axioms CRNT.TransversalSection.isPeriodic_returnMap_fixedPoint

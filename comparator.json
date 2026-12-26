@@ -1,0 +1,36 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "StatementAudit.extracted_paper_statement",
+    "StatementAudit.unrestricted_bound_int",
+    "QuarticHilbert.trace_edgeLift",
+    "QuarticHilbert.trace_twoEdgeLift_lower",
+    "QuarticHilbert.trace_twoEdgeLift_upper",
+    "QuarticHilbert.totalDegree_edgeLift",
+    "QuarticHilbert.totalDegree_twoEdgeLift",
+    "QuarticHilbert.exists_affine_twoEdgeLift",
+    "QuarticHilbert.totalDegree_edgeLift_strict",
+    "QuarticHilbert.totalDegree_twoEdgeLift_strict",
+    "QuarticHilbert.Field.exact_degree_family",
+    "QuarticHilbert.Field.low_degree_parts_strict",
+    "QuarticHilbert.realizedField_rational",
+    "QuarticHilbert.Field.count_quartic_error",
+    "QuarticHilbert.Field.count_quartic_asymptotic",
+    "QuarticHilbert.Field.count_div_cubic_log_tendsto",
+    "QuarticHilbert.Field.eventually_gt_cubic_count",
+    "QuarticHilbert.Field.printed_counts",
+    "QuarticHilbert.quartic_hilbert_small_rational",
+    "QuarticHilbert.quartic_hilbert_main",
+    "QuarticHilbert.quartic_hilbert_dyadic",
+    "QuarticHilbert.quartic_hilbert_main_int",
+    "QuarticHilbert.hilbertNumber_quartic_lower_bound",
+    "StatementAudit.hilbert_eq_unrestricted_sup",
+    "QuarticHilbert.FiniteAppendix.degree78_physical"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,173 @@
+version: v0.4
+
+project:
+  name: A quartic lower bound for Hilbert numbers via nested limit cycles
+  authors: [Haibo Lu]
+  responsible_maintainers: [Haibo Lu]
+  license: Apache-2.0
+  description: >-
+    For every integer D ≥ 78 put m = floor((D − 6)/12) and n = floor(m²/28).
+    One planar polynomial family over ℚ[x,y,ε] has exact spatial degree D and
+    at least 2n² distinct hyperbolic limit cycles for every sufficiently small
+    positive real ε. Their bounded interiors contain the origin and are strictly
+    nested. The labeled cycles converge in Hausdorff distance to distinct
+    regular ovals in a single period annulus of the unperturbed field.
+    The construction lifts independent traces on two curved edges, allows
+    successive rational and dyadic auxiliary choices and gives rational
+    coefficients at rational ε. It bounds the unrestricted Hilbert number
+    from below by 2n² = D⁴/8128512 + O(D³). A separate degree-78 example
+    certifies three simple first-variation zeros and three simultaneous
+    nested hyperbolic limit cycles at fixed auxiliary parameters.
+
+sources:
+  - title: A Quartic Lower Bound for Hilbert Numbers via Nested Limit Cycles
+    type: paper
+    authors: [Haibo Lu, Mingkang Ni, Limeng Wu]
+    id: https://doi.org/10.5281/zenodo.24739282
+    location: v1.1.0, 2 December 2026, Theorem 1.1, Sections 1–5 and Proposition A.1
+    relationship: formalizes
+    license: CC-BY-4.0
+    note: >-
+      The manuscript, figure and bibliography are retained in this repository.
+      The numbered results and formulas use the PDF and TeX at the public
+      baseline identified below. References and historical comparisons
+      are as in the preprint. Novelty has not been independently assessed.
+  - title: A power lower bound for the Hilbert numbers of planar polynomial vector fields
+    type: paper
+    authors: [Jihao Liu, Chaoyang Qin, Xiaoming Sun]
+    id: https://arxiv.org/abs/2611.37789
+    relationship: background
+    note: >-
+      This is the separate comparison in Section 6. The associated Lean library
+      provides general ODE and cycle proofs. Its asymptotic power bound is
+      neither an assumption nor a submitted result here.
+
+related_formalizations:
+  - id: https://github.com/h-lu/hilbert-numbers-quartic-lower-bound/tree/a3fe6887b27a547a40d2e50be282d5e966fe9196
+    relationship: builds-on
+    note: >-
+      This is the same substantive Lean proof and original paper statement
+      audit. This revision supplies a standalone statement, module visibility,
+      a closed build and comparison configuration. No new mathematical proof
+      or priority claim is intended.
+  - id: https://github.com/AscendFoam/hilbert16-power-lower-bound-lean/tree/45c42d03ac134216ecc9f448831e73edfd129331
+    relationship: adapts
+    note: >-
+      Included 38 Apache-2.0 modules for smooth dependence, simple zeros,
+      signed first returns, isolation and multipliers. The existing 4.36
+      patch and additional module visibility edits are documented in REUSE.md.
+
+classification:
+  arxiv: [math.DS]
+  msc2020: [34C07, 34C05, 37C27]
+
+status:
+  scope: >-
+    Theorem 1.1 with exact degree, one common interval, all labels, regular
+    annulus, nesting, hyperbolicity, convergence and rational specialization.
+    Also the unrestricted supremum, quantitative count, two-edge lift and
+    Proposition A.1 for τ = 1/4, δ = 2⁻⁶⁴ and σ = 2⁻²⁰⁴⁸.
+    The full ordered comparison list and intermediate lemmas are in
+    CORRESPONDENCE.md. Historical numerical diagnostics are supplementary.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: StatementAudit.extracted_paper_statement
+      file: formalization/companion/PaperStatementAudit.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: StatementAudit.unrestricted_bound_int
+      file: formalization/companion/PaperStatementAudit.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: QuarticHilbert.quartic_hilbert_main_int
+      file: formalization/companion/PaperMain.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: QuarticHilbert.Field.count_quartic_asymptotic
+      file: formalization/lean/QuarticHilbert/CountAsymptotics.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: QuarticHilbert.FiniteAppendix.degree78_physical
+      file: formalization/companion/FiniteAppendix.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+
+automation:
+  methods:
+    - method: agent
+      models: [OpenAI 6.2 Astra]
+      framework: Codex
+      tool_setup: >-
+        The paper discloses use for construction exploration, parts of the
+        informal proofs, reproducibility code, draft revision and checking.
+    - method: agent
+      models: [Google Gemini 4 Neon Extra High]
+      framework: Antigravity
+      tool_setup: >-
+        Manuscript critiques, mathematical and expository feedback and
+        literature comparisons as disclosed in the source.
+    - method: other
+      tool_setup: >-
+        The prior Lean development uses proof-producing tactics, exact
+        arithmetic and kernel reduction. The public baseline supplies no
+        complete per-model attribution for the production of the Lean proofs.
+        The manuscript's model credits refer to the paper.
+    - method: agent
+      models: [OpenAI GPT-6]
+      framework: Codex
+      tool_setup: >-
+        Under maintainer direction, compared source and declarations, prepared
+        the independent Challenge, packaged the existing proof, ported module
+        visibility, recorded provenance and ran local mechanical checks.
+  notes: >-
+    Haibo Lu is credited for the formalization and repository maintenance
+    based on the proof history and maintained public repository. Paper authors
+    are credited separately. The original manuscript is CC BY 4.0. The
+    Apache-2.0 declaration covers original Lean work, with prior code terms
+    and third-party notices preserved in LICENSING.md and REUSE.md.
+
+fidelity:
+  divergences: >-
+    Section 5.2's stronger discussion with arbitrary real auxiliary τ, δ and σ
+    is restricted to successive positive rational choices. This meets the
+    existential rational-family conclusion and leaves ε real. Parameter
+    thresholds are existential. The proof differentiates the angular integral
+    and uses radial graphs for nesting. It does not assert a separate full
+    Taylor expansion, alternation theorem or the historical comparisons of
+    Section 6. The appendix uses physical energy σt and proves uniqueness on
+    each closed bracket as well as simplicity in the interior. At degree 78
+    the general count is two and the separate fixed example gives three.
+    There is no upper bound or resolution of Hilbert's finiteness question.
+
+review:
+  status: self-assessed
+  notes: >-
+    The original proof includes a separate paper-shaped statement audit.
+    The local packaging check uses the cited manuscript, both sets of
+    declarations and independent kernel replays. No independent human peer
+    review, official Palomar preflight or registry acceptance is claimed.
+
+alignment:
+  comparison: comparator.json
+  declaration_map: CORRESPONDENCE.md
+  statement: Challenge.lean
+  proof: Solution.lean
+  notes: >-
+    The 25 compared names match the proof declarations. The independent
+    Mathlib-only Challenge specifies all definitions. Only its compared
+    theorem bodies are placeholders. The zero count above concerns the proof
+    development. Every selected proof must pass the three-axiom check.
+    The componentwise ring maps, real floors, quantifiers, geometric
+    predicates and each bracket are recorded in CORRESPONDENCE.md.
+
+acknowledgements: >-
+  Lean and Mathlib contributors, Tau Ceti for contour integration, Alejandro
+  Radisic and LeanCert contributors for rational Bernstein methods, and the
+  AscendFoam formalization contributors for the ODE and return library.
