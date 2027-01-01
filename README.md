@@ -1,5 +1,9 @@
 # A Quartic Lower Bound for Hilbert Numbers via Nested Limit Cycles
 
+[![Lean verification](https://github.com/h-lu/hilbert-numbers-quartic-lower-bound/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/h-lu/hilbert-numbers-quartic-lower-bound/actions/runs/47727601704)
+
+**Formalization scope:** Theorem 1.1 and the separate degree-78 example; main Lean proof checks and 25 exact historical official preflight targets passed. Registry submission is pending. [verification run 1](https://github.com/h-lu/hilbert-numbers-quartic-lower-bound/actions/runs/47727601704) · [verification run 2](https://github.com/h-lu/hilbert-numbers-quartic-lower-bound/actions/runs/51917259558).
+
 **Haibo Lu, Mingkang Ni, and Limeng Wu · 2 December 2026**
 
 **Version 1.1.0** · Revised historical context, proof exposition, and reproducibility notes.
