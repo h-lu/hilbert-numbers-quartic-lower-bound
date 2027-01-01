@@ -1,0 +1,17 @@
+name: Palomar full mechanical preflight
+on:
+  push:
+    branches: [palomar-double-edge-provenance-preflight-20270101]
+permissions:
+  contents: read
+jobs:
+  palomar-preflight:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: h-lu/hilbert-numbers-quartic-lower-bound
+      commit: 634ddc078e47e109c86cd6efd48b2c99b0b11420
+      pipeline_commit: e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+      request_id: dedg20270101
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"comparator_config_path":"comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
