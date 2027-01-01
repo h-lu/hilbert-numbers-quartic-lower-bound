@@ -1,0 +1,5 @@
+PASS LEAN-SOURCES.sha256
+PASS records/vendor.sha256
+PASS historical Lean sources 96, header ports 18
+PASS vendor modules 38 patched upstream source hashes
+PASS 75 verbatim declarations from 15 files

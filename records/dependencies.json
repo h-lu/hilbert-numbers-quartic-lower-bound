@@ -1,0 +1,57 @@
+{
+  "LeanCert": {
+    "license": "Apache-2.0",
+    "license_sha256": "b6483eb31d324f7ec37b3207046a1a3fd7c56a1d770a71b30b7a96e502f09d59",
+    "git_tree": "64f5276d87e3663871f0b1923bd16613b540e45c"
+  },
+  "TauCeti": {
+    "license": "Apache-2.0",
+    "license_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "git_tree": "2a61886d770ebcdc70e62a85cdfab87595c0b015"
+  },
+  "mathlib": {
+    "license": "Apache-2.0",
+    "license_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "git_tree": "501eafb7ebff36206265263f5ef70166d6d7f9c7"
+  },
+  "plausible": {
+    "license": "Apache-2.0",
+    "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "git_tree": "b3bc794fc8b303c36ad1dc166f506bec9fc6e5d9"
+  },
+  "LeanSearchClient": {
+    "license": "Apache-2.0",
+    "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "git_tree": "90ef0ff8b8a89217ae89192040537b69134750da"
+  },
+  "importGraph": {
+    "license": "Apache-2.0",
+    "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "git_tree": "15f04b2b5ca7d37157d5107972f9b558f7c0f2ad"
+  },
+  "proofwidgets": {
+    "license": "Apache-2.0",
+    "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "git_tree": "b74dbe730e1d934137b62ea0715cc56d0faad8bc"
+  },
+  "aesop": {
+    "license": "Apache-2.0",
+    "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "git_tree": "5c6c19d2bb3ebb3782040a6c365c646e57b3ee54"
+  },
+  "Qq": {
+    "license": "Apache-2.0",
+    "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "git_tree": "4dc3640943a28d477af64e37b4acb4c2bfb10906"
+  },
+  "batteries": {
+    "license": "Apache-2.0",
+    "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "git_tree": "4e8e144160181b85e3c81c18afdb78a026a0b0dd"
+  },
+  "Cli": {
+    "license": "MIT",
+    "license_sha256": "f7e95706807e931782b6efd9a9d2789508a52423ad67b56ee7e5e324362d4aac",
+    "git_tree": "4b16d89b2945e965b45f505d85772ba9ef0c2aed"
+  }
+}

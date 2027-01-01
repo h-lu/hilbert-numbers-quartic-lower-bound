@@ -1,0 +1,107 @@
+{
+  "formalization/vendor/Hilbert16/Target.lean": [
+    ["Plane", 25, 1],
+    ["PolynomialVectorField", 28, 1],
+    ["fieldValue", 31, 2],
+    ["divergence", 35, 2],
+    ["PeriodicSolution", 39, 3],
+    ["PeriodicOrbit", 44, 2],
+    ["IsolatedOrbit", 48, 3],
+    ["HyperbolicLimitCycle", 52, 6]
+  ],
+  "formalization/lean/PlanarDynamics/NestTransport.lean": [
+    ["OneNest", 64, 9]
+  ],
+  "formalization/companion/PeriodAnnulus.lean": [
+    ["RegularEnergy", 81, 1],
+    ["IsRegularPeriodAnnulus", 83, 9],
+    ["translatedAnnulus", 384, 2],
+    ["translatedEnergy", 388, 1]
+  ],
+  "formalization/companion/PaperStatementAudit.lean": [
+    ["State", 100, 1],
+    ["CoefficientFamily", 103, 1],
+    ["evaluated", 106, 2],
+    ["physicalCycle", 109, 9],
+    ["FieldsAtMost", 120, 2]
+  ],
+  "formalization/lean/QuarticHilbert/TraceLift.lean": [
+    ["Plane", 131, 1],
+    ["edgeTrace", 135, 4],
+    ["transverse", 140, 2],
+    ["edgeLift", 144, 3],
+    ["twoEdgeLift", 149, 2]
+  ],
+  "formalization/lean/QuarticHilbert/PencilData.lean": [
+    ["Gaussian", 157, 1],
+    ["UP", 160, 1],
+    ["imaginaryUnit", 163, 1],
+    ["scale", 166, 2],
+    ["factors", 169, 4],
+    ["lowerArg", 175, 1],
+    ["upperArg", 178, 1],
+    ["weighted", 180, 2],
+    ["AffineLift", 184, 3],
+    ["AffineLift.atInput", 189, 2],
+    ["liftEdges", 192, 4],
+    ["polynomialLift", 198, 1],
+    ["numeratorLift", 201, 1]
+  ],
+  "formalization/lean/QuarticHilbert/PolynomialField.lean": [
+    ["energyPoly", 212, 2],
+    ["hamiltonianX", 216, 1],
+    ["hamiltonianY", 219, 3],
+    ["component", 223, 3],
+    ["energyInput", 228, 2],
+    ["physicalPencil", 232, 2],
+    ["physicalNumerator", 236, 2],
+    ["speedPoly", 240, 3],
+    ["perturbationPoly", 245, 5],
+    ["translateY", 251, 3],
+    ["FieldParts", 255, 5],
+    ["fieldParts", 262, 4],
+    ["rationalFamily", 267, 8],
+    ["specialize", 277, 2],
+    ["realCoefficients", 281, 1]
+  ],
+  "formalization/lean/QuarticHilbert/OvalGeometry.lean": [
+    ["Point", 292, 1],
+    ["shear", 295, 1],
+    ["unshear", 298, 1],
+    ["boxEnergy", 301, 1],
+    ["energy", 304, 1],
+    ["box", 307, 1],
+    ["fromDisk", 310, 1],
+    ["radius", 312, 2],
+    ["physicalOval", 315, 2]
+  ],
+  "formalization/lean/QuarticHilbert/OvalTopology.lean": [
+    ["physicalAnnulus", 318, 2]
+  ],
+  "formalization/lean/QuarticHilbert/OvalFlight.lean": [
+    ["diskAngle", 321, 2],
+    ["physicalAngle", 325, 1],
+    ["angularIntegral", 327, 3]
+  ],
+  "formalization/lean/QuarticHilbert/FieldRealization.lean": [
+    ["coordinates", 337, 1],
+    ["atPoint", 340, 1]
+  ],
+  "formalization/companion/SectionChart.lean": [
+    ["phaseForward", 348, 2],
+    ["phaseBackward", 352, 1],
+    ["smooth_phaseForward", 355, 8],
+    ["smooth_phaseBackward", 365, 3],
+    ["phaseChart", 369, 8],
+    ["realizedField", 378, 4]
+  ],
+  "formalization/companion/CycleRealization.lean": [
+    ["referenceOval", 391, 2]
+  ],
+  "formalization/companion/FamilyConclusion.lean": [
+    ["FamilyConclusion", 403, 14]
+  ],
+  "formalization/companion/HilbertNumber.lean": [
+    ["Achievable", 418, 6]
+  ]
+}
